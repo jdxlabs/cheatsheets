@@ -23,3 +23,5 @@ go get -v <my_lib>
 * [A Tour of Go](https://tour.golang.org/welcome/1)
 * [Go cheatsheet](https://devhints.io/go)
 * [Fiche de secours - Golang (FR)](https://louhde.tech/cheatsheet/golang/fds-golang)
+* [Awesome Go](https://github.com/avelino/awesome-go)
+
