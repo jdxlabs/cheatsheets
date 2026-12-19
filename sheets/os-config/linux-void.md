@@ -197,4 +197,12 @@ flatpak list --app
 flatpak update
 flatpak search <my-app>
 flatpak uninstall <my-app>
+
+# example installs, find apps id in : https://flathub.org
+sudo flatpak install flathub com.brave.Browser -y
+sudo flatpak install flathub com.tomjwatson.Emote -y
+sudo flatpak install flathub io.github.tuner_labs.tuner -y
+
+# allow dev folder, to find custom brave extensions
+flatpak override --user --filesystem=~/dev com.brave.Browser
 ```
