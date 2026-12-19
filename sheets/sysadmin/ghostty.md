@@ -52,10 +52,44 @@ EOF
 ```
 
 
+# Configuration template
+```bash
+mkdir -p ~/.config/ghostty
+
+cat <<'EOF' > ~/.config/ghostty/config
+# --- Appearance ---
+theme = TokyoNight Night
+font-size = 11
+# font-family = "JetBrainsMono Nerd Font"
+
+# --- Visibility ---
+window-padding-x = 8
+window-padding-y = 6
+window-decoration = true
+cursor-style = block
+cursor-style-blink = false
+mouse-hide-while-typing = true
+
+# --- Compatibility ---
+term = xterm-256color
+shell-integration = detect
+copy-on-select = clipboard
+clipboard-read = allow
+clipboard-write = allow
+
+# --- Performance ---
+background-opacity = 1.0
+EOF
+```
+
+
 # usefull commands
 ```bash
 
 # show themes
 ghostty +list-themes
+
+# validate config
+ghostty +validate-config
 
 ```
