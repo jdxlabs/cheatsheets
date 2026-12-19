@@ -10,7 +10,7 @@ sudo xbps-install -S ghostty
 mkdir -p ~/.config/ghostty
 cat <<'EOF' > ~/.config/ghostty/config
 theme = nightfox
-font-size = 11
+font-size = 10
 EOF
 
 ```
@@ -46,7 +46,7 @@ EOF
 mkdir -p ~/.config/ghostty
 cat <<'EOF' > ~/.config/ghostty/config.ghostty
 theme = Nightfox
-font-size = 11
+font-size = 10
 EOF
 
 ```
@@ -59,7 +59,7 @@ mkdir -p ~/.config/ghostty
 cat <<'EOF' > ~/.config/ghostty/config
 # --- Appearance ---
 theme = nightfox
-font-size = 11
+font-size = 10
 # font-family = "JetBrainsMono Nerd Font"
 
 # --- Visibility ---
@@ -73,9 +73,6 @@ mouse-hide-while-typing = true
 # --- Compatibility ---
 term = xterm-256color
 shell-integration = detect
-copy-on-select = clipboard
-clipboard-read = allow
-clipboard-write = allow
 
 # --- Performance ---
 background-opacity = 1.0
