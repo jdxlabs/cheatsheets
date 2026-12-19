@@ -47,10 +47,11 @@ sudo xbps-install -S xarchiver unzip 7zip
 sudo xbps-install -S void-repo-nonfree && sudo xbps-install -S unrar
 
 # dev
-sudo xbps-install -S vscode-oss
-sudo xbps-install -S sublime-text4
+sudo xbps-install -S ghostty
+mise use -g neovim@latest zellij@latest
 sudo xbps-install -S git tree tig
 sudo xbps-install -S podman podman-compose
+sudo xbps-install -S vscode-oss sublime-text4
 
 # games
 sudo xbps-install -S minigalaxy
