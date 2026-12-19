@@ -145,6 +145,31 @@ sudo vim /etc/cups/printers.conf
 sudo tail -f /var/log/cups/error_log
 ```
 
+### Debloat Brave browser
+
+```bash
+sudo mkdir -p /etc/brave/policies/managed
+
+sudo tee /etc/brave/policies/managed/debloat.json > /dev/null <<'EOF'
+{
+  "BraveRewardsDisabled": true,
+  "BraveWalletDisabled": true,
+  "BraveVPNDisabled": true,
+  "BraveAIChatEnabled": false,
+  "BraveStatsPingEnabled": false,
+  "BraveNewsDisabled": true,
+  "BraveTalkDisabled": true,
+  "TorDisabled": true,
+  "BraveP3AEnabled": false,
+  "UrlKeyedAnonymizedDataCollectionEnabled": false,
+  "SafeBrowsingExtendedReportingEnabled": false,
+  "MetricsReportingEnabled": false
+}
+EOF
+
+# then, show settings with : brave://policy
+```
+
 
 ### Install Apps with Flatpak
 
