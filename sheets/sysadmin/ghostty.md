@@ -9,8 +9,8 @@ sudo xbps-install -S ghostty
 # Define config
 mkdir -p ~/.config/ghostty
 cat <<'EOF' > ~/.config/ghostty/config
-font-size = 11
 theme = nightfox
+font-size = 11
 EOF
 
 ```
@@ -45,8 +45,8 @@ EOF
 # Define config
 mkdir -p ~/.config/ghostty
 cat <<'EOF' > ~/.config/ghostty/config.ghostty
-font-size = 11
 theme = Nightfox
+font-size = 11
 EOF
 
 ```
@@ -58,7 +58,7 @@ mkdir -p ~/.config/ghostty
 
 cat <<'EOF' > ~/.config/ghostty/config
 # --- Appearance ---
-theme = TokyoNight Night
+theme = nightfox
 font-size = 11
 # font-family = "JetBrainsMono Nerd Font"
 
