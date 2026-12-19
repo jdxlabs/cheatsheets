@@ -203,6 +203,8 @@ sudo flatpak install flathub com.brave.Browser -y
 sudo flatpak install flathub com.tomjwatson.Emote -y
 sudo flatpak install flathub io.github.tuner_labs.tuner -y
 
-# allow dev folder, to find custom brave extensions
-flatpak override --user --filesystem=~/dev com.brave.Browser
+# allow user folder, to allow to explore it
+flatpak override --user --filesystem=~/ com.brave.Browser
+flatpak kill com.brave.Browser
+
 ```
